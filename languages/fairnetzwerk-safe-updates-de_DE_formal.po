@@ -1,0 +1,430 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Fairnetzwerk Safe Updates 0.5.0\n"
+"Language: de_DE_formal\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "File access"
+msgstr "Dateizugriff"
+
+msgid ""
+"WordPress needs FTP credentials on this server, so automatic rollback cannot"
+" write files. Backups are still made; restore them manually."
+msgstr ""
+"WordPress braucht auf diesem Server FTP-Zugangsdaten, daher kann das "
+"automatische Zurückrollen keine Dateien schreiben. Sicherungen werden "
+"trotzdem angelegt; stellen Sie sie bei Bedarf manuell wieder her."
+
+msgid "Update checked, site works. Watching for errors for a few minutes."
+msgstr ""
+"Update geprüft, Seite funktioniert. Die nächsten Minuten wird weiter auf "
+"Fehler geachtet."
+
+msgid "PHP fatal error in %1$s, line %2$d"
+msgstr "PHP-Fehler in %1$s, Zeile %2$d"
+
+msgid ""
+"Safe Updates has just rolled back the update that caused this error. Please "
+"reload the page in a minute."
+msgstr ""
+"Update-Schutz hat das Update, das diesen Fehler verursacht hat, gerade "
+"rückgängig gemacht. Bitte laden Sie die Seite in einer Minute neu."
+
+msgid "The error occurred in other code right after the update."
+msgstr "Der Fehler trat direkt nach dem Update in anderem Code auf."
+
+msgid ""
+"The site may still show errors for up to a minute while the server refreshes"
+" its cache. If it does not recover, the cause seems to be elsewhere."
+msgstr ""
+"Die Seite kann noch bis zu einer Minute Fehler zeigen, bis der Server seinen"
+" Zwischenspeicher erneuert hat. Erholt sie sich nicht, liegt die Ursache "
+"offenbar woanders."
+
+msgid "%1$s (back to %2$s, %3$s was not installed)"
+msgstr "%1$s (zurück auf %2$s, %3$s wurde nicht übernommen)"
+
+msgid "Backed up"
+msgstr "Gesichert am"
+
+msgid "Backup failed, the update ran without protection."
+msgstr "Sicherung fehlgeschlagen, das Update lief ohne Schutz."
+
+msgid "Backup file not found."
+msgstr "Sicherungsdatei nicht gefunden."
+
+msgid "Backup folder"
+msgstr "Sicherungsordner"
+
+msgid "Backup not found."
+msgstr "Sicherung nicht gefunden."
+
+msgid "Backups"
+msgstr "Sicherungen"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Details: Tools > Safe Updates"
+msgstr "Details: Werkzeuge > Update-Schutz"
+
+msgid "Dismiss"
+msgstr "Ausblenden"
+
+msgid "Empty page at %s"
+msgstr "Leere Seite bei %s"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid ""
+"Every plugin and theme is backed up before an update. If your site breaks "
+"afterwards, the update is rolled back automatically."
+msgstr ""
+"Jedes Plugin und Theme wird vor einem Update gesichert. Funktioniert Ihre "
+"Seite danach nicht mehr, wird das Update automatisch rückgängig gemacht."
+
+msgid "HTTP %1$d at %2$s"
+msgstr "HTTP %1$d bei %2$s"
+
+msgid "Log"
+msgstr "Protokoll"
+
+msgid "Loopback request failed: %s"
+msgstr "Selbstabfrage fehlgeschlagen: %s"
+
+msgid "Manual restore failed: %s"
+msgstr "Manuelle Wiederherstellung fehlgeschlagen: %s"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "No backup possible: the backup folder is not writable."
+msgstr "Keine Sicherung möglich: Der Sicherungsordner ist nicht beschreibbar."
+
+msgid "No backups yet. They are created automatically with the next update."
+msgstr ""
+"Noch keine Sicherungen. Sie entstehen automatisch beim nächsten Update."
+
+msgid "No entries yet."
+msgstr "Noch keine Einträge."
+
+msgid "No write access to the file system."
+msgstr "Kein Schreibzugriff auf das Dateisystem."
+
+msgid "Not run yet."
+msgstr "Noch nicht gelaufen."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "PHP error message on %s"
+msgstr "PHP-Fehlermeldung auf %s"
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Previous version restored manually."
+msgstr "Vorherige Version manuell wiederhergestellt."
+
+msgid "Previous version restored."
+msgstr "Vorherige Version wiederhergestellt."
+
+msgid "Protection active. Site checked successfully on %s."
+msgstr "Schutz aktiv. Seite erfolgreich geprüft am %s."
+
+msgid "Restore"
+msgstr "Wiederherstellen"
+
+msgid "Restore failed, see log."
+msgstr "Wiederherstellung fehlgeschlagen, siehe Protokoll."
+
+msgid ""
+"Restore this version now? The currently installed version will be replaced."
+msgstr ""
+"Diese Version jetzt wiederherstellen? Die aktuell installierte Version wird "
+"ersetzt."
+
+msgid "Restored"
+msgstr "Wiederhergestellt"
+
+msgid "Result"
+msgstr "Ergebnis"
+
+msgid "Roll back automatically when the site breaks after an update"
+msgstr ""
+"Automatisch zurückrollen, wenn die Seite nach einem Update nicht mehr "
+"funktioniert"
+
+msgid "Rollback failed: %s"
+msgstr "Zurückrollen fehlgeschlagen: %s"
+
+msgid "Rolled back"
+msgstr "Zurückgerollt"
+
+msgid "Safe Updates"
+msgstr "Update-Schutz"
+
+msgid ""
+"Safe Updates rolled back an update because your site stopped working: %s."
+msgstr ""
+"Update-Schutz hat ein Update rückgängig gemacht, weil Ihre Seite nicht mehr "
+"funktionierte: %s."
+
+msgid "Safe Updates:"
+msgstr "Update-Schutz:"
+
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+msgid "Self-test"
+msgstr "Selbsttest"
+
+msgid "Self-test finished."
+msgstr "Selbsttest abgeschlossen."
+
+msgid "Send an email to the site administrator after a rollback"
+msgstr "Nach dem Zurückrollen eine E-Mail an den Administrator senden"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+msgid "Show details"
+msgstr "Details anzeigen"
+
+msgid "Site could not be checked after the update: %s"
+msgstr "Seite konnte nach dem Update nicht geprüft werden: %s"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Test now"
+msgstr "Jetzt testen"
+
+msgid "The backup archive is incomplete."
+msgstr "Das Sicherungsarchiv ist unvollständig."
+
+msgid "The current version could not be removed."
+msgstr "Die aktuelle Version konnte nicht entfernt werden."
+
+msgid "The last %d versions of each plugin and theme are kept."
+msgstr ""
+"Von jedem Plugin und Theme werden die letzten %d Versionen aufbewahrt."
+
+msgid "The site answered with HTTP %d; the check is not conclusive."
+msgstr "Die Seite antwortete mit HTTP %d, die Prüfung ist nicht eindeutig."
+
+msgid "The site still shows errors, the cause seems to be elsewhere."
+msgstr ""
+"Die Seite zeigt weiterhin Fehler, die Ursache liegt offenbar woanders."
+
+msgid "Theme"
+msgstr "Theme"
+
+msgid "Time"
+msgstr "Zeit"
+
+msgid "Type"
+msgstr "Art"
+
+msgid "Update checked, site works."
+msgstr "Update geprüft, Seite funktioniert."
+
+msgid "Update rolled back automatically (%s)."
+msgstr "Update automatisch zurückgerollt (%s)."
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Warning"
+msgstr "Warnung"
+
+msgid "You are not allowed to do this."
+msgstr "Dazu fehlt Ihnen die Berechtigung."
+
+msgid ""
+"Your server blocks requests to its own site, so updates cannot be checked. "
+"Backups are still made."
+msgstr ""
+"Ihr Server blockiert Anfragen an die eigene Seite, daher können Updates "
+"nicht geprüft werden. Sicherungen werden trotzdem angelegt."
+
+msgid ""
+"Your site already shows errors. Automatic rollback stays off until the site "
+"works again."
+msgstr ""
+"Ihre Seite zeigt bereits Fehler. Das automatische Zurückrollen bleibt aus, "
+"bis die Seite wieder funktioniert."
+
+msgid ""
+"Your site shows errors after updating %1$s (%2$s). Automatic rollback is off"
+" or the site was not healthy before. You can restore the previous version "
+"under Tools > Safe Updates."
+msgstr ""
+"Ihre Seite zeigt nach dem Update von %1$s Fehler (%2$s). Das automatische "
+"Zurückrollen ist aus oder die Seite war vorher schon fehlerhaft. Unter "
+"Werkzeuge > Update-Schutz können Sie die vorherige Version wiederherstellen."
+
+msgid "[%s] Update rolled back"
+msgstr "[%s] Update zurückgerollt"
+
+msgid "not writable, no backups possible"
+msgstr "nicht beschreibbar, keine Sicherungen möglich"
+
+msgid "writable, protected against web access"
+msgstr "beschreibbar, gegen Zugriff von außen geschützt"
+
+msgid "Fairnetzwerk Safe Updates"
+msgstr "Fairnetzwerk Update-Schutz"
+
+msgid ""
+"Backs up every plugin and theme before it is updated and rolls the update "
+"back automatically if your site breaks afterwards."
+msgstr ""
+"Sichert jedes Plugin und Theme vor dem Update und macht das Update "
+"automatisch rückgängig, wenn Ihre Seite danach nicht mehr funktioniert."
+
+msgid "[%s] Your emergency link"
+msgstr "[%s] Ihr Notfall-Link"
+
+msgid "Emergency protection is off."
+msgstr "Der Notfallschutz ist ausgeschaltet."
+
+msgid "Emergency protection is on."
+msgstr "Der Notfallschutz ist eingeschaltet."
+
+msgid "Used emergency page:"
+msgstr "Benutzung der Rettungsseite:"
+
+msgid ""
+"Anyone with this link can switch off plugins on your site. If it gets lost "
+"or into the wrong hands, simply create a new one – the old link stops "
+"working at once."
+msgstr ""
+"Wer diesen Link hat, kann auf Ihrer Seite Plugins abschalten. Geht er "
+"verloren oder in falsche Hände, erstellen Sie einfach einen neuen – der alte"
+" Link funktioniert dann sofort nicht mehr."
+
+msgid ""
+"Early guard missing – it is installed again on the next admin page load."
+msgstr ""
+"Frühwächter fehlt – er wird beim nächsten Aufruf des Backends neu "
+"eingerichtet."
+
+msgid ""
+"The emergency page could not be prepared because the backup folder is not "
+"writable."
+msgstr ""
+"Die Rettungsseite konnte nicht vorbereitet werden, weil der Sicherungsordner"
+" nicht beschreibbar ist."
+
+msgid ""
+"Keep this link safe (for example as a bookmark). It opens the emergency page"
+" even when your site and the dashboard no longer work. Anyone with this link"
+" can switch off plugins on your site."
+msgstr ""
+"Bewahren Sie diesen Link sicher auf (zum Beispiel als Lesezeichen). Er "
+"öffnet die Rettungsseite auch dann, wenn Ihre Seite und das Backend nicht "
+"mehr funktionieren. Wer diesen Link hat, kann auf Ihrer Seite Plugins "
+"abschalten."
+
+msgid ""
+"Emergency page: a secret link that opens before plugins and the theme load. "
+"If your site and the dashboard are down, you can switch off plugins, restore"
+" backups or switch off the theme there."
+msgstr ""
+"Rettungsseite: ein geheimer Link, der sich öffnet, bevor Plugins und Theme "
+"geladen werden. Sind Ihre Seite und das Backend ausgefallen, können Sie dort"
+" Plugins abschalten, Sicherungen zurückspielen oder das Theme abschalten."
+
+msgid "Switch on emergency protection"
+msgstr "Notfallschutz einschalten"
+
+msgid "Emergency protection"
+msgstr "Notfallschutz"
+
+msgid "Two extra safety nets for the worst case:"
+msgstr "Zwei zusätzliche Sicherheitsnetze für den Ernstfall:"
+
+msgid "The early guard could not be installed."
+msgstr "Der Frühwächter konnte nicht eingerichtet werden."
+
+msgid "Your emergency link (shown only now – save it as a bookmark):"
+msgstr ""
+"Ihr Notfall-Link (wird nur jetzt angezeigt – speichern Sie ihn als "
+"Lesezeichen):"
+
+msgid "Create new emergency link"
+msgstr "Neuen Notfall-Link erstellen"
+
+msgid "Early guard installed."
+msgstr "Frühwächter ist eingerichtet."
+
+msgid ""
+"Early guard: a small file in wp-content/mu-plugins starts the update guard "
+"before all other plugins. Then a fatal error in any freshly updated plugin "
+"is rolled back, no matter in which order plugins load."
+msgstr ""
+"Frühwächter: Eine kleine Datei in wp-content/mu-plugins startet den Update-"
+"Schutz vor allen anderen Plugins. So wird ein schwerer Fehler in jedem "
+"frisch aktualisierten Plugin zurückgerollt, egal in welcher Reihenfolge die "
+"Plugins laden."
+
+msgid ""
+"The emergency page could not be opened as a test. Your server may block "
+"requests from the site to itself. Try your emergency link in the browser; if"
+" it does not open, create a new one."
+msgstr ""
+"Die Rettungsseite ließ sich zum Test nicht öffnen. Möglicherweise blockiert "
+"Ihr Server Anfragen der Seite an sich selbst. Probieren Sie Ihren Notfall-"
+"Link im Browser aus; öffnet er sich nicht, erstellen Sie einen neuen."
+
+msgid "On since %s."
+msgstr "Eingeschaltet seit %s."
+
+msgid ""
+"A different file with the same name already exists in mu-plugins; it was "
+"left untouched."
+msgstr ""
+"In mu-plugins gibt es bereits eine andere Datei mit diesem Namen; sie wurde "
+"nicht angetastet."
+
+msgid "The mu-plugins folder could not be created."
+msgstr "Der Ordner mu-plugins konnte nicht angelegt werden."
+
+msgid "Switch off"
+msgstr "Ausschalten"
+
+msgid "%s switched off"
+msgstr "%s abgeschaltet"
+
+msgid "%s switched on again"
+msgstr "%s wieder eingeschaltet"
+
+msgid "%1$s: version %2$s restored"
+msgstr "%1$s: Version %2$s zurückgespielt"
+
+msgid "Theme switched off"
+msgstr "Theme abgeschaltet"
+
+msgid "Theme switched on again"
+msgstr "Theme wieder eingeschaltet"
+
+msgid "Maintenance mode ended"
+msgstr "Wartungsmodus beendet"
+
+msgid "Unknown action"
+msgstr "Unbekannte Aktion"
+
+msgid "Backup"
+msgstr "Sicherung"

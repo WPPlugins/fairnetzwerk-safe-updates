@@ -1,0 +1,375 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Fairnetzwerk Safe Updates 0.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fairnetzwerk-safe-updates\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: fairnetzwerk-safe-updates\n"
+
+msgid "File access"
+msgstr ""
+
+msgid ""
+"WordPress needs FTP credentials on this server, so automatic rollback cannot"
+" write files. Backups are still made; restore them manually."
+msgstr ""
+
+msgid "Update checked, site works. Watching for errors for a few minutes."
+msgstr ""
+
+msgid "PHP fatal error in %1$s, line %2$d"
+msgstr ""
+
+msgid ""
+"Safe Updates has just rolled back the update that caused this error. Please "
+"reload the page in a minute."
+msgstr ""
+
+msgid "The error occurred in other code right after the update."
+msgstr ""
+
+msgid ""
+"The site may still show errors for up to a minute while the server refreshes"
+" its cache. If it does not recover, the cause seems to be elsewhere."
+msgstr ""
+
+msgid "%1$s (back to %2$s, %3$s was not installed)"
+msgstr ""
+
+msgid "Backed up"
+msgstr ""
+
+msgid "Backup failed, the update ran without protection."
+msgstr ""
+
+msgid "Backup file not found."
+msgstr ""
+
+msgid "Backup folder"
+msgstr ""
+
+msgid "Backup not found."
+msgstr ""
+
+msgid "Backups"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Details: Tools > Safe Updates"
+msgstr ""
+
+msgid "Dismiss"
+msgstr ""
+
+msgid "Empty page at %s"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid ""
+"Every plugin and theme is backed up before an update. If your site breaks "
+"afterwards, the update is rolled back automatically."
+msgstr ""
+
+msgid "HTTP %1$d at %2$s"
+msgstr ""
+
+msgid "Log"
+msgstr ""
+
+msgid "Loopback request failed: %s"
+msgstr ""
+
+msgid "Manual restore failed: %s"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "No backup possible: the backup folder is not writable."
+msgstr ""
+
+msgid "No backups yet. They are created automatically with the next update."
+msgstr ""
+
+msgid "No entries yet."
+msgstr ""
+
+msgid "No write access to the file system."
+msgstr ""
+
+msgid "Not run yet."
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "PHP error message on %s"
+msgstr ""
+
+msgid "Plugin"
+msgstr ""
+
+msgid "Previous version restored manually."
+msgstr ""
+
+msgid "Previous version restored."
+msgstr ""
+
+msgid "Protection active. Site checked successfully on %s."
+msgstr ""
+
+msgid "Restore"
+msgstr ""
+
+msgid "Restore failed, see log."
+msgstr ""
+
+msgid ""
+"Restore this version now? The currently installed version will be replaced."
+msgstr ""
+
+msgid "Restored"
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "Roll back automatically when the site breaks after an update"
+msgstr ""
+
+msgid "Rollback failed: %s"
+msgstr ""
+
+msgid "Rolled back"
+msgstr ""
+
+msgid "Safe Updates"
+msgstr ""
+
+msgid ""
+"Safe Updates rolled back an update because your site stopped working: %s."
+msgstr ""
+
+msgid "Safe Updates:"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Self-test"
+msgstr ""
+
+msgid "Self-test finished."
+msgstr ""
+
+msgid "Send an email to the site administrator after a rollback"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "Show details"
+msgstr ""
+
+msgid "Site could not be checked after the update: %s"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Test now"
+msgstr ""
+
+msgid "The backup archive is incomplete."
+msgstr ""
+
+msgid "The current version could not be removed."
+msgstr ""
+
+msgid "The last %d versions of each plugin and theme are kept."
+msgstr ""
+
+msgid "The site answered with HTTP %d; the check is not conclusive."
+msgstr ""
+
+msgid "The site still shows errors, the cause seems to be elsewhere."
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Update checked, site works."
+msgstr ""
+
+msgid "Update rolled back automatically (%s)."
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "You are not allowed to do this."
+msgstr ""
+
+msgid ""
+"Your server blocks requests to its own site, so updates cannot be checked. "
+"Backups are still made."
+msgstr ""
+
+msgid ""
+"Your site already shows errors. Automatic rollback stays off until the site "
+"works again."
+msgstr ""
+
+msgid ""
+"Your site shows errors after updating %1$s (%2$s). Automatic rollback is off"
+" or the site was not healthy before. You can restore the previous version "
+"under Tools > Safe Updates."
+msgstr ""
+
+msgid "[%s] Update rolled back"
+msgstr ""
+
+msgid "not writable, no backups possible"
+msgstr ""
+
+msgid "writable, protected against web access"
+msgstr ""
+
+msgid "Fairnetzwerk Safe Updates"
+msgstr ""
+
+msgid ""
+"Backs up every plugin and theme before it is updated and rolls the update "
+"back automatically if your site breaks afterwards."
+msgstr ""
+
+msgid "[%s] Your emergency link"
+msgstr ""
+
+msgid "Emergency protection is off."
+msgstr ""
+
+msgid "Emergency protection is on."
+msgstr ""
+
+msgid "Used emergency page:"
+msgstr ""
+
+msgid ""
+"Anyone with this link can switch off plugins on your site. If it gets lost "
+"or into the wrong hands, simply create a new one – the old link stops "
+"working at once."
+msgstr ""
+
+msgid ""
+"Early guard missing – it is installed again on the next admin page load."
+msgstr ""
+
+msgid ""
+"The emergency page could not be prepared because the backup folder is not "
+"writable."
+msgstr ""
+
+msgid ""
+"Keep this link safe (for example as a bookmark). It opens the emergency page"
+" even when your site and the dashboard no longer work. Anyone with this link"
+" can switch off plugins on your site."
+msgstr ""
+
+msgid ""
+"Emergency page: a secret link that opens before plugins and the theme load. "
+"If your site and the dashboard are down, you can switch off plugins, restore"
+" backups or switch off the theme there."
+msgstr ""
+
+msgid "Switch on emergency protection"
+msgstr ""
+
+msgid "Emergency protection"
+msgstr ""
+
+msgid "Two extra safety nets for the worst case:"
+msgstr ""
+
+msgid "The early guard could not be installed."
+msgstr ""
+
+msgid "Your emergency link (shown only now – save it as a bookmark):"
+msgstr ""
+
+msgid "Create new emergency link"
+msgstr ""
+
+msgid "Early guard installed."
+msgstr ""
+
+msgid ""
+"Early guard: a small file in wp-content/mu-plugins starts the update guard "
+"before all other plugins. Then a fatal error in any freshly updated plugin "
+"is rolled back, no matter in which order plugins load."
+msgstr ""
+
+msgid ""
+"The emergency page could not be opened as a test. Your server may block "
+"requests from the site to itself. Try your emergency link in the browser; if"
+" it does not open, create a new one."
+msgstr ""
+
+msgid "On since %s."
+msgstr ""
+
+msgid ""
+"A different file with the same name already exists in mu-plugins; it was "
+"left untouched."
+msgstr ""
+
+msgid "The mu-plugins folder could not be created."
+msgstr ""
+
+msgid "Switch off"
+msgstr ""
+
+msgid "%s switched off"
+msgstr ""
+
+msgid "%s switched on again"
+msgstr ""
+
+msgid "%1$s: version %2$s restored"
+msgstr ""
+
+msgid "Theme switched off"
+msgstr ""
+
+msgid "Theme switched on again"
+msgstr ""
+
+msgid "Maintenance mode ended"
+msgstr ""
+
+msgid "Unknown action"
+msgstr ""
+
+msgid "Backup"
+msgstr ""

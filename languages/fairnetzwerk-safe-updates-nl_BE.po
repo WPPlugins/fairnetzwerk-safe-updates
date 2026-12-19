@@ -1,0 +1,425 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Fairnetzwerk Safe Updates 0.5.0\n"
+"Language: nl_BE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "File access"
+msgstr "Bestandstoegang"
+
+msgid ""
+"WordPress needs FTP credentials on this server, so automatic rollback cannot"
+" write files. Backups are still made; restore them manually."
+msgstr ""
+"WordPress heeft op deze server FTP-gegevens nodig, daarom kan het "
+"automatisch terugdraaien geen bestanden schrijven. Er worden nog steeds "
+"back-ups gemaakt; zet ze handmatig terug."
+
+msgid "Update checked, site works. Watching for errors for a few minutes."
+msgstr ""
+"Update gecontroleerd, de site werkt. De komende minuten wordt nog op fouten "
+"gelet."
+
+msgid "PHP fatal error in %1$s, line %2$d"
+msgstr "PHP-fout in %1$s, regel %2$d"
+
+msgid ""
+"Safe Updates has just rolled back the update that caused this error. Please "
+"reload the page in a minute."
+msgstr ""
+"Veilige Updates heeft de update die deze fout veroorzaakte zojuist "
+"teruggedraaid. Laad de pagina over een minuut opnieuw."
+
+msgid "The error occurred in other code right after the update."
+msgstr "De fout trad direct na de update op in andere code."
+
+msgid ""
+"The site may still show errors for up to a minute while the server refreshes"
+" its cache. If it does not recover, the cause seems to be elsewhere."
+msgstr ""
+"De site kan nog tot een minuut fouten tonen terwijl de server zijn cache "
+"vernieuwt. Herstelt de site zich niet, dan ligt de oorzaak blijkbaar ergens "
+"anders."
+
+msgid "%1$s (back to %2$s, %3$s was not installed)"
+msgstr "%1$s (terug naar %2$s, %3$s is niet geïnstalleerd)"
+
+msgid "Backed up"
+msgstr "Back-updatum"
+
+msgid "Backup failed, the update ran without protection."
+msgstr "Back-up mislukt, de update is zonder bescherming uitgevoerd."
+
+msgid "Backup file not found."
+msgstr "Back-upbestand niet gevonden."
+
+msgid "Backup folder"
+msgstr "Back-upmap"
+
+msgid "Backup not found."
+msgstr "Back-up niet gevonden."
+
+msgid "Backups"
+msgstr "Back-ups"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Details: Tools > Safe Updates"
+msgstr "Details: Gereedschap > Veilige Updates"
+
+msgid "Dismiss"
+msgstr "Verbergen"
+
+msgid "Empty page at %s"
+msgstr "Lege pagina op %s"
+
+msgid "Error"
+msgstr "Fout"
+
+msgid ""
+"Every plugin and theme is backed up before an update. If your site breaks "
+"afterwards, the update is rolled back automatically."
+msgstr ""
+"Van elke plugin en elk thema wordt vóór een update een back-up gemaakt. "
+"Werkt je site daarna niet meer, dan wordt de update automatisch "
+"teruggedraaid."
+
+msgid "HTTP %1$d at %2$s"
+msgstr "HTTP %1$d op %2$s"
+
+msgid "Log"
+msgstr "Logboek"
+
+msgid "Loopback request failed: %s"
+msgstr "Verzoek aan de eigen site mislukt: %s"
+
+msgid "Manual restore failed: %s"
+msgstr "Handmatig terugzetten mislukt: %s"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "No backup possible: the backup folder is not writable."
+msgstr "Geen back-up mogelijk: de back-upmap is niet schrijfbaar."
+
+msgid "No backups yet. They are created automatically with the next update."
+msgstr ""
+"Nog geen back-ups. Ze worden automatisch gemaakt bij de volgende update."
+
+msgid "No entries yet."
+msgstr "Nog geen vermeldingen."
+
+msgid "No write access to the file system."
+msgstr "Geen schrijftoegang tot het bestandssysteem."
+
+msgid "Not run yet."
+msgstr "Nog niet uitgevoerd."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Overview"
+msgstr "Overzicht"
+
+msgid "PHP error message on %s"
+msgstr "PHP-foutmelding op %s"
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Previous version restored manually."
+msgstr "Vorige versie handmatig teruggezet."
+
+msgid "Previous version restored."
+msgstr "Vorige versie teruggezet."
+
+msgid "Protection active. Site checked successfully on %s."
+msgstr "Bescherming actief. Site succesvol gecontroleerd op %s."
+
+msgid "Restore"
+msgstr "Terugzetten"
+
+msgid "Restore failed, see log."
+msgstr "Terugzetten mislukt, zie het logboek."
+
+msgid ""
+"Restore this version now? The currently installed version will be replaced."
+msgstr ""
+"Deze versie nu terugzetten? De momenteel geïnstalleerde versie wordt "
+"vervangen."
+
+msgid "Restored"
+msgstr "Teruggezet"
+
+msgid "Result"
+msgstr "Resultaat"
+
+msgid "Roll back automatically when the site breaks after an update"
+msgstr "Automatisch terugdraaien als de site na een update niet meer werkt"
+
+msgid "Rollback failed: %s"
+msgstr "Terugdraaien mislukt: %s"
+
+msgid "Rolled back"
+msgstr "Teruggedraaid"
+
+msgid "Safe Updates"
+msgstr "Veilige Updates"
+
+msgid ""
+"Safe Updates rolled back an update because your site stopped working: %s."
+msgstr ""
+"Veilige Updates heeft een update teruggedraaid omdat je site niet meer "
+"werkte: %s."
+
+msgid "Safe Updates:"
+msgstr "Veilige Updates:"
+
+msgid "Save settings"
+msgstr "Instellingen opslaan"
+
+msgid "Self-test"
+msgstr "Zelftest"
+
+msgid "Self-test finished."
+msgstr "Zelftest voltooid."
+
+msgid "Send an email to the site administrator after a rollback"
+msgstr "Na het terugdraaien een e-mail sturen naar de beheerder van de site"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Settings saved."
+msgstr "Instellingen opgeslagen."
+
+msgid "Show details"
+msgstr "Details tonen"
+
+msgid "Site could not be checked after the update: %s"
+msgstr "De site kon na de update niet worden gecontroleerd: %s"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Test now"
+msgstr "Nu testen"
+
+msgid "The backup archive is incomplete."
+msgstr "Het back-uparchief is onvolledig."
+
+msgid "The current version could not be removed."
+msgstr "De huidige versie kon niet worden verwijderd."
+
+msgid "The last %d versions of each plugin and theme are kept."
+msgstr "Van elke plugin en elk thema worden de laatste %d versies bewaard."
+
+msgid "The site answered with HTTP %d; the check is not conclusive."
+msgstr "De site antwoordde met HTTP %d; de controle is niet eenduidig."
+
+msgid "The site still shows errors, the cause seems to be elsewhere."
+msgstr ""
+"De site toont nog steeds fouten, de oorzaak ligt blijkbaar ergens anders."
+
+msgid "Theme"
+msgstr "Thema"
+
+msgid "Time"
+msgstr "Tijd"
+
+msgid "Type"
+msgstr "Soort"
+
+msgid "Update checked, site works."
+msgstr "Update gecontroleerd, de site werkt."
+
+msgid "Update rolled back automatically (%s)."
+msgstr "Update automatisch teruggedraaid (%s)."
+
+msgid "Version"
+msgstr "Versie"
+
+msgid "Warning"
+msgstr "Waarschuwing"
+
+msgid "You are not allowed to do this."
+msgstr "Je hebt geen toestemming om dit te doen."
+
+msgid ""
+"Your server blocks requests to its own site, so updates cannot be checked. "
+"Backups are still made."
+msgstr ""
+"Je server blokkeert verzoeken aan de eigen site, daarom kunnen updates niet "
+"worden gecontroleerd. Er worden nog steeds back-ups gemaakt."
+
+msgid ""
+"Your site already shows errors. Automatic rollback stays off until the site "
+"works again."
+msgstr ""
+"Je site toont al fouten. Automatisch terugdraaien blijft uit totdat de site "
+"weer werkt."
+
+msgid ""
+"Your site shows errors after updating %1$s (%2$s). Automatic rollback is off"
+" or the site was not healthy before. You can restore the previous version "
+"under Tools > Safe Updates."
+msgstr ""
+"Je site toont fouten na de update van %1$s (%2$s). Automatisch terugdraaien "
+"staat uit of de site was al niet in orde. Je kunt de vorige versie "
+"terugzetten onder Gereedschap > Veilige Updates."
+
+msgid "[%s] Update rolled back"
+msgstr "[%s] Update teruggedraaid"
+
+msgid "not writable, no backups possible"
+msgstr "niet schrijfbaar, geen back-ups mogelijk"
+
+msgid "writable, protected against web access"
+msgstr "schrijfbaar, beschermd tegen toegang via het web"
+
+msgid "Fairnetzwerk Safe Updates"
+msgstr "Fairnetzwerk Veilige Updates"
+
+msgid ""
+"Backs up every plugin and theme before it is updated and rolls the update "
+"back automatically if your site breaks afterwards."
+msgstr ""
+"Maakt van elke plugin en elk thema een back-up vóór de update en draait de "
+"update automatisch terug als je site daarna niet meer werkt."
+
+msgid "[%s] Your emergency link"
+msgstr "[%s] Je noodlink"
+
+msgid "Emergency protection is off."
+msgstr "De noodbescherming staat uit."
+
+msgid "Emergency protection is on."
+msgstr "De noodbescherming staat aan."
+
+msgid "Used emergency page:"
+msgstr "Gebruik van de noodpagina:"
+
+msgid ""
+"Anyone with this link can switch off plugins on your site. If it gets lost "
+"or into the wrong hands, simply create a new one – the old link stops "
+"working at once."
+msgstr ""
+"Iedereen met deze link kan plugins op je site uitschakelen. Raakt hij kwijt "
+"of in verkeerde handen, maak dan gewoon een nieuwe aan: de oude link werkt "
+"dan meteen niet meer."
+
+msgid ""
+"Early guard missing – it is installed again on the next admin page load."
+msgstr ""
+"Vroege bewaker ontbreekt: hij wordt opnieuw geïnstalleerd zodra het "
+"dashboard weer wordt geladen."
+
+msgid ""
+"The emergency page could not be prepared because the backup folder is not "
+"writable."
+msgstr ""
+"De noodpagina kon niet worden voorbereid omdat de back-upmap niet "
+"schrijfbaar is."
+
+msgid ""
+"Keep this link safe (for example as a bookmark). It opens the emergency page"
+" even when your site and the dashboard no longer work. Anyone with this link"
+" can switch off plugins on your site."
+msgstr ""
+"Bewaar deze link op een veilige plek (bijvoorbeeld als bladwijzer). Hij "
+"opent de noodpagina ook als je site en het dashboard niet meer werken. "
+"Iedereen met deze link kan plugins op je site uitschakelen."
+
+msgid ""
+"Emergency page: a secret link that opens before plugins and the theme load. "
+"If your site and the dashboard are down, you can switch off plugins, restore"
+" backups or switch off the theme there."
+msgstr ""
+"Noodpagina: een geheime link die opent voordat plugins en het thema worden "
+"geladen. Liggen je site en het dashboard plat, dan kun je daar plugins "
+"uitschakelen, back-ups terugzetten of het thema uitschakelen."
+
+msgid "Switch on emergency protection"
+msgstr "Noodbescherming inschakelen"
+
+msgid "Emergency protection"
+msgstr "Noodbescherming"
+
+msgid "Two extra safety nets for the worst case:"
+msgstr "Twee extra vangnetten voor het ergste geval:"
+
+msgid "The early guard could not be installed."
+msgstr "De vroege bewaker kon niet worden geïnstalleerd."
+
+msgid "Your emergency link (shown only now – save it as a bookmark):"
+msgstr "Je noodlink (alleen nu zichtbaar, bewaar hem als bladwijzer):"
+
+msgid "Create new emergency link"
+msgstr "Nieuwe noodlink maken"
+
+msgid "Early guard installed."
+msgstr "Vroege bewaker geïnstalleerd."
+
+msgid ""
+"Early guard: a small file in wp-content/mu-plugins starts the update guard "
+"before all other plugins. Then a fatal error in any freshly updated plugin "
+"is rolled back, no matter in which order plugins load."
+msgstr ""
+"Vroege bewaker: een klein bestand in wp-content/mu-plugins start de "
+"updatebescherming vóór alle andere plugins. Zo wordt een fatale fout in elke"
+" net bijgewerkte plugin teruggedraaid, ongeacht de volgorde waarin plugins "
+"laden."
+
+msgid ""
+"The emergency page could not be opened as a test. Your server may block "
+"requests from the site to itself. Try your emergency link in the browser; if"
+" it does not open, create a new one."
+msgstr ""
+"De noodpagina kon bij de test niet worden geopend. Mogelijk blokkeert je "
+"server verzoeken van de site aan zichzelf. Probeer je noodlink in de "
+"browser; opent hij niet, maak dan een nieuwe aan."
+
+msgid "On since %s."
+msgstr "Aan sinds %s."
+
+msgid ""
+"A different file with the same name already exists in mu-plugins; it was "
+"left untouched."
+msgstr ""
+"In mu-plugins bestaat al een ander bestand met dezelfde naam; het is niet "
+"aangeraakt."
+
+msgid "The mu-plugins folder could not be created."
+msgstr "De map mu-plugins kon niet worden aangemaakt."
+
+msgid "Switch off"
+msgstr "Uitschakelen"
+
+msgid "%s switched off"
+msgstr "%s uitgeschakeld"
+
+msgid "%s switched on again"
+msgstr "%s weer ingeschakeld"
+
+msgid "%1$s: version %2$s restored"
+msgstr "%1$s: versie %2$s teruggezet"
+
+msgid "Theme switched off"
+msgstr "Thema uitgeschakeld"
+
+msgid "Theme switched on again"
+msgstr "Thema weer ingeschakeld"
+
+msgid "Maintenance mode ended"
+msgstr "Onderhoudsmodus beëindigd"
+
+msgid "Unknown action"
+msgstr "Onbekende actie"
+
+msgid "Backup"
+msgstr "Back-up"
